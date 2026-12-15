@@ -6,8 +6,7 @@
 A *superpermutation* on n symbols is a string that contains every permutation of the symbols as a contiguous
 substring: `123121321` contains all six permutations of `123`. The shortest possible length is known exactly only
 for n ≤ 6. For larger n, researchers compete to find shorter strings. Since October 2026 Jay Pantone's
-Superpermutation Almanac has checked and listed the shortest known superpermutation for every n up to 14. Fifteen
-people, me among them, have set records there since November, often within hours of each other. This repository
+Superpermutation Almanac has checked and listed the shortest known superpermutation for every n up to 14. This repository
 holds my contributions, made in conjunction with Claude.
 
 ## At a glance
