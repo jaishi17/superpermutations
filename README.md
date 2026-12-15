@@ -49,7 +49,7 @@ Dates are when the Almanac received the word (UTC). "Saved" is the number of let
 | 11 Dec | 13 | [W-0305](https://superpermutations.com/w/W-0305) | 6,747,689,925 | 84 | exact re-cut and re-order of Karl Mielnicki's W-0298 |
 | 12 Dec | 11 | [W-0348](https://superpermutations.com/w/W-0348) | 43,930,301 | 2 | exact re-cut of Jay Pantone's W-0342 |
 
-None of these is a record today. The race moved on, often starting from these words; the current records are on
+None of these is a record today; the current records are on
 the [Almanac's front page](https://superpermutations.com).
 
 ## How the records were found
