@@ -1,0 +1,18 @@
+# compiled tools
+tools/spcheck
+tools/spcheckp
+tools/detour_decode
+tools/detour_encode
+tools/detour_stream
+tools/detourcheck
+tools/detourstat
+tools/delstream
+*.o
+*.dSYM/
+# decoded words (hundreds of MB to tens of GB)
+*.word
+word.txt
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store

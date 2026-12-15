@@ -1,0 +1,38 @@
+Shorter superpermutations: provenance and third-party notices
+
+Construction
+Every word in records/ is built with Jay Pantone's 43/80 construction
+(https://github.com/jaypantone/superperm-upper-43-80, Apache License 2.0). The 2-loops, slices, selections,
+completion, transport and closed trails are his.
+
+Words derived from other researchers' words
+The Superpermutation Almanac (https://superpermutations.com) publishes its data under the Creative Commons
+Attribution 4.0 licence (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Several words in records/ start
+from Almanac words by other researchers. records/README.md ("How each word was made") says for each what was changed.
+- W-0205 (n = 9): selection recovered from Jay Pantone's W-0202 and changed; W-0202's word transferred onto it.
+- W-0235, W-0240 (n = 12): Derek Mahoney's W-0234 and W-0236, with block transports and compound moves.
+- W-0249, W-0257, W-0261 (n = 12): Jakub Halfar's W-0246, W-0253 and W-0260, with pair and compound moves.
+- W-0301 (n = 12): Jakub Halfar's W-0289, re-cut.
+- W-0275 (n = 13): William Echols's W-0272, with a changed selection and a new arrangement.
+- W-0305 (n = 13): Karl Mielnicki's W-0298, re-cut and re-ordered.
+- W-0278, W-0292, W-0300 (n = 14): the selection of Stefan Djokovic's W-0273, with added level-9 units.
+- W-0348 (n = 11): Jay Pantone's W-0342, re-cut.
+The n = 12 words of 29-30 November rely on the block structure of Stefan Djokovic's W-0194, and the n = 13 words
+use Jakub Halfar's 720-loop block.
+
+Code
+tools/, methods/ and early/ were written for this project. The Detour reader and writers in tools/ were written from
+the Almanac's format description (https://superpermutations.com/format.txt); no code of the Almanac's detour program
+(MIT licence, Jay Pantone) is included. No code from Jakub Halfar's repository
+https://github.com/jhalfar/superpermutations (Apache License 2.0) is included either:
+- methods/n09-walk-shortcut/shortcut.py, methods/n09-walk-shortcut/surgery.py and
+  methods/n13-reimaged-blocks/absglob.py import his gcore.py, which has to be fetched from his repository;
+- methods/n12-block-transports/segs.cpp and methods/n14-native-holes/mod12.cpp follow the conventions of his
+  gcore.py, and methods/n13-reimaged-blocks/sel13.h and methods/n14-native-holes/spell14b.cpp follow the completion
+  rules of his geng.py. They are C++ re-implementations and copy none of his code.
+Several words were polished with Halfar's published tools, which were run as programs and are not included.
+
+How the work was done
+This work was done in conjunction with Claude. The project was directed by the repository owner. The searches were
+run by AI agents: a team of Claude Code agents wrote most of the code in tools/ and methods/, and a separate team of
+ChatGPT agents explored geometry-based selections (no record; not included).
