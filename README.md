@@ -9,7 +9,7 @@ for n ≤ 6. For larger n, researchers compete to find shorter strings. Since Oc
 Superpermutation Almanac has checked and listed the shortest known superpermutation for every n up to 14. This repository
 holds my contributions, made in conjunction with Claude.
 
-## At a glance
+## Overview
 
 - **16 records.** Each word in [`records/`](records) was the shortest known superpermutation for its n when it was
   submitted to the Almanac.
